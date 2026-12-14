@@ -88,5 +88,5 @@ projeto-credito-power-bi/
 ├── projeto_credito_dashboard.pdf
 ├── dados/            (CSVs)
 ├── imagens/          (prints das páginas do dashboard)
-└── docs/             (roteiro do projeto, opcional)
+
 ```
